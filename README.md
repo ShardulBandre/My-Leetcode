@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/ShardulBandre/My-Leetcode/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/ShardulBandre/My-Leetcode/tree/master/0018-4sum) |
 | [0027-remove-element](https://github.com/ShardulBandre/My-Leetcode/tree/master/0027-remove-element) |
+| [0035-search-insert-position](https://github.com/ShardulBandre/My-Leetcode/tree/master/0035-search-insert-position) |
 | [0041-first-missing-positive](https://github.com/ShardulBandre/My-Leetcode/tree/master/0041-first-missing-positive) |
 | [0048-rotate-image](https://github.com/ShardulBandre/My-Leetcode/tree/master/0048-rotate-image) |
 | [0056-merge-intervals](https://github.com/ShardulBandre/My-Leetcode/tree/master/0056-merge-intervals) |
@@ -153,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/ShardulBandre/My-Leetcode/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/ShardulBandre/My-Leetcode/tree/master/0069-sqrtx) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/ShardulBandre/My-Leetcode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0268-missing-number](https://github.com/ShardulBandre/My-Leetcode/tree/master/0268-missing-number) |
